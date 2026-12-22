@@ -26,8 +26,6 @@ class GraphifyRs < Formula
     end
   end
 
-  conflicts_with "graphify-go", because: "both install a graphify binary"
-
   def install
     bin.install "graphify"
   end
