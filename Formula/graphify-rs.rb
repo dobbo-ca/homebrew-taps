@@ -1,28 +1,28 @@
 class GraphifyRs < Formula
   desc "Turn a codebase into a queryable knowledge graph (Rust port of graphify-go)"
   homepage "https://github.com/dobbo-ca/graphify-rs"
-  version "v0.3.0"
+  version "v0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.3.0/graphify-rs-v0.3.0-darwin-arm64.tar.gz"
-      sha256 "db2637d08e904d5e3b0e2c0937872539bf1ab8267f02ed59ea61ed7ad94d66fd"
+      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.4.0/graphify-rs-v0.4.0-darwin-arm64.tar.gz"
+      sha256 "33970b84e83e779bdbe40c143c3a99a169e4d2c190e0e9aa4d4cbe57a669e49f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.3.0/graphify-rs-v0.3.0-darwin-amd64.tar.gz"
-      sha256 "91ad8894c39c99f81332f0a1da2bf8db72212c7f109f118af729cd4c086d0a90"
+      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.4.0/graphify-rs-v0.4.0-darwin-amd64.tar.gz"
+      sha256 "5b16477a8b8dd20def0b55507e3e35782c108c99236f7092915c2d6ee959c9aa"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.3.0/graphify-rs-v0.3.0-linux-arm64.tar.gz"
-      sha256 "15a8bd9c8d1dc8a8d5a3fd73a464b8338400e683178dfa43f0be938bee8d9e23"
+      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.4.0/graphify-rs-v0.4.0-linux-arm64.tar.gz"
+      sha256 "fd75bbb0804e6d33a9b4a69dc1a7d2de012b6226b6efb876aa780e8262c30498"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.3.0/graphify-rs-v0.3.0-linux-amd64.tar.gz"
-      sha256 "baad29d096ee5ba2bde3c24ea96c6b3e68d6b6a4d2d9c3a5c582d023030e022d"
+      url "https://github.com/dobbo-ca/graphify-rs/releases/download/v0.4.0/graphify-rs-v0.4.0-linux-amd64.tar.gz"
+      sha256 "4da712966225f723c8853c93e673b3f8e6a5fba9bf43aa07b8c2729a49be5281"
     end
   end
 
